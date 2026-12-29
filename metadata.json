@@ -1,0 +1,6 @@
+{
+  "name": "Duel Bayang",
+  "description": "Game pertarungan stickman 1 lawan 1 berbasis sprite sheet 96x96 dengan kontrol joystick, tiga tingkat kesulitan bot, dan efek pukulan dinamis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
